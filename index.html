@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranav Rahangdale | Accessible Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Pranav Rahangdale, a Computer Science and Engineering (IoT) student building accessible web applications and practical software projects."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Pranav Rahangdale | Accessible Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Explore projects, technical skills, and accessible web work by Pranav Rahangdale."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Pranav Rahangdale Home">
+        Pranav Rahangdale
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <section aria-labelledby="hero-heading">
+        <h1 id="hero-heading">Pranav Rahangdale</h1>
+        <p>
+          B.Tech Computer Science and Engineering (IoT) student at G H Raisoni College of Engineering,
+          Nagpur, focused on semantic HTML, accessible interfaces, JavaScript, Node.js, and C++.
+        </p>
+        <a href="projects.html" class="btn">View Projects</a>
+      </section>
+
+      <section aria-labelledby="highlights-heading">
+        <h2 id="highlights-heading">Core Focus Areas</h2>
+        <div class="card-grid">
+          <article class="card" aria-labelledby="focus-web">
+            <h3 id="focus-web">Frontend &amp; Accessibility</h3>
+            <p>
+              Semantic HTML5 landmarks, keyboard navigation, clear visual contrast, and responsive
+              layouts built without relying on heavy frameworks.
+            </p>
+          </article>
+          <article class="card" aria-labelledby="focus-backend">
+            <h3 id="focus-backend">Backend &amp; Databases</h3>
+            <p>
+              Server-side development with Node.js alongside relational database fundamentals in SQL
+              and PostgreSQL.
+            </p>
+          </article>
+          <article class="card" aria-labelledby="focus-dsa">
+            <h3 id="focus-dsa">Problem Solving in C++</h3>
+            <p>
+              Consistent practice in core data structures, algorithms, and object-oriented programming
+              principles.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="info-box" aria-label="Availability note">
+        <h2>Open to Software &amp; Web Opportunities</h2>
+        <p>
+          Actively building practical portfolio applications and strengthening core engineering
+          fundamentals. Reach out via the <a href="contact.html">contact page</a> to connect.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 Pranav Rahangdale. Built with semantic HTML5 and accessible design practices.</p>
+    </div>
+  </footer>
+</body>
+</html>

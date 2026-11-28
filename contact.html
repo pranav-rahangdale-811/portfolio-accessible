@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Pranav Rahangdale Portfolio</title>
+  <meta
+    name="description"
+    content="Get in touch with Pranav Rahangdale regarding software development opportunities, internships, or project collaborations."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact | Pranav Rahangdale Portfolio" />
+  <meta
+    property="og:description"
+    content="Send a message using an accessible, keyboard-friendly contact form."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Pranav Rahangdale Home">
+        Pranav Rahangdale
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <section aria-labelledby="contact-heading">
+        <h1 id="contact-heading">Contact Me</h1>
+        <p>
+          Use the form below to send a message. Every field is labeled and supports full keyboard
+          navigation.
+        </p>
+
+        <form action="#" method="post" aria-label="Contact form">
+          <div class="form-group">
+            <label for="full-name">Full Name *</label>
+            <input
+              type="text"
+              id="full-name"
+              name="fullName"
+              autocomplete="name"
+              required
+              aria-describedby="name-help"
+            />
+            <div id="name-help" class="helper-text">Enter your first and last name.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="email-address">Email Address *</label>
+            <input
+              type="email"
+              id="email-address"
+              name="email"
+              autocomplete="email"
+              required
+              aria-describedby="email-help"
+            />
+            <div id="email-help" class="helper-text">We will only use this to reply to your inquiry.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-topic">Topic</label>
+            <select id="inquiry-topic" name="topic">
+              <option value="internship">Internship / Entry-Level Role</option>
+              <option value="collaboration">Project Collaboration</option>
+              <option value="general">General Question</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message-box">Message *</label>
+            <textarea
+              id="message-box"
+              name="message"
+              rows="5"
+              required
+              aria-describedby="message-help"
+            ></textarea>
+            <div id="message-help" class="helper-text">Include relevant details or links.</div>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 Pranav Rahangdale. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
