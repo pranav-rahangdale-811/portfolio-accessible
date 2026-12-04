@@ -32,42 +32,51 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+      <button type="button" id="theme-toggle" class="btn" aria-pressed="false">
+        Dark Mode
+      </button>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <div class="container">
+    <div class="container page-layout">
       <section aria-labelledby="projects-heading">
         <h1 id="projects-heading">Projects</h1>
         <p>
           Hands-on builds focusing on clean structure, practical workflows, and usability.
         </p>
 
-        <div class="card-grid">
+        <div class="card-grid card-grid--three">
           <article class="card" aria-labelledby="proj-expense">
-            <h2 id="proj-expense">Expenditure Management Web App</h2>
-            <p>
-              Responsive frontend application built with HTML, CSS, and vanilla JavaScript supporting
-              transaction tracking, category filtering, and balance calculations.
-            </p>
+            <div>
+              <h2 id="proj-expense">Expenditure Management Web App</h2>
+              <p>
+                Responsive frontend application built with HTML, CSS, and vanilla JavaScript supporting
+                transaction tracking, category filtering, and balance calculations.
+              </p>
+            </div>
             <p><strong>Tech:</strong> HTML5, CSS3, Vanilla JavaScript</p>
           </article>
 
           <article class="card" aria-labelledby="proj-iot">
-            <h2 id="proj-iot">Collaborative IoT System</h2>
-            <p>
-              Hardware-software project combining sensor monitoring and structured logic to solve a
-              real-world monitoring problem.
-            </p>
+            <div>
+              <h2 id="proj-iot">Collaborative IoT System</h2>
+              <p>
+                Hardware-software project combining sensor monitoring and structured logic to solve a
+                real-world monitoring problem.
+              </p>
+            </div>
             <p><strong>Tech:</strong> Embedded / IoT, C/C++</p>
           </article>
 
           <article class="card" aria-labelledby="proj-wanderlust">
-            <h2 id="proj-wanderlust">Full-CRUD Listing Platform</h2>
-            <p>
-              Web application implementing full create, read, update, and delete workflows for
-              structured listing data.
-            </p>
+            <div>
+              <h2 id="proj-wanderlust">Full-CRUD Listing Platform</h2>
+              <p>
+                Web application implementing full create, read, update, and delete workflows for
+                structured listing data.
+              </p>
+            </div>
             <p><strong>Tech:</strong> HTML, CSS, JavaScript, Node.js</p>
           </article>
         </div>
@@ -80,5 +89,20 @@
       <p>&copy; 2026 Pranav Rahangdale. All rights reserved.</p>
     </div>
   </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark-theme");
+      toggleBtn.textContent = "Light Mode";
+      toggleBtn.setAttribute("aria-pressed", "true");
+    }
+    toggleBtn.addEventListener("click", () => {
+      const isDark = document.body.classList.toggle("dark-theme");
+      toggleBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+      toggleBtn.setAttribute("aria-pressed", String(isDark));
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+  </script>
 </body>
 </html>

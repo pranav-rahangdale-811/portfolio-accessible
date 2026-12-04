@@ -32,46 +32,51 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+      <button type="button" id="theme-toggle" class="btn" aria-pressed="false">
+        Dark Mode
+      </button>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <div class="container">
-      <section aria-labelledby="hero-heading">
-        <h1 id="hero-heading">Pranav Rahangdale</h1>
-        <p>
-          B.Tech Computer Science and Engineering (IoT) student at G H Raisoni College of Engineering,
-          Nagpur, focused on semantic HTML, accessible interfaces, JavaScript, Node.js, and C++.
-        </p>
-        <a href="projects.html" class="btn">View Projects</a>
-      </section>
+    <div class="container page-layout page-layout--sidebar">
+      <div class="page-layout">
+        <section aria-labelledby="hero-heading">
+          <h1 id="hero-heading">Pranav Rahangdale</h1>
+          <p>
+            B.Tech Computer Science and Engineering (IoT) student at G H Raisoni College of Engineering,
+            Nagpur, focused on semantic HTML, accessible interfaces, JavaScript, Node.js, and C++.
+          </p>
+          <a href="projects.html" class="btn">View Projects</a>
+        </section>
 
-      <section aria-labelledby="highlights-heading">
-        <h2 id="highlights-heading">Core Focus Areas</h2>
-        <div class="card-grid">
-          <article class="card" aria-labelledby="focus-web">
-            <h3 id="focus-web">Frontend &amp; Accessibility</h3>
-            <p>
-              Semantic HTML5 landmarks, keyboard navigation, clear visual contrast, and responsive
-              layouts built without relying on heavy frameworks.
-            </p>
-          </article>
-          <article class="card" aria-labelledby="focus-backend">
-            <h3 id="focus-backend">Backend &amp; Databases</h3>
-            <p>
-              Server-side development with Node.js alongside relational database fundamentals in SQL
-              and PostgreSQL.
-            </p>
-          </article>
-          <article class="card" aria-labelledby="focus-dsa">
-            <h3 id="focus-dsa">Problem Solving in C++</h3>
-            <p>
-              Consistent practice in core data structures, algorithms, and object-oriented programming
-              principles.
-            </p>
-          </article>
-        </div>
-      </section>
+        <section aria-labelledby="highlights-heading">
+          <h2 id="highlights-heading">Core Focus Areas</h2>
+          <div class="card-grid card-grid--three">
+            <article class="card" aria-labelledby="focus-web">
+              <h3 id="focus-web">Frontend &amp; Accessibility</h3>
+              <p>
+                Semantic HTML5 landmarks, keyboard navigation, clear visual contrast, and responsive
+                layouts built without relying on heavy frameworks.
+              </p>
+            </article>
+            <article class="card" aria-labelledby="focus-backend">
+              <h3 id="focus-backend">Backend &amp; Databases</h3>
+              <p>
+                Server-side development with Node.js alongside relational database fundamentals in SQL
+                and PostgreSQL.
+              </p>
+            </article>
+            <article class="card" aria-labelledby="focus-dsa">
+              <h3 id="focus-dsa">Problem Solving in C++</h3>
+              <p>
+                Consistent practice in core data structures, algorithms, and object-oriented programming
+                principles.
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
 
       <aside class="info-box" aria-label="Availability note">
         <h2>Open to Software &amp; Web Opportunities</h2>
@@ -88,5 +93,20 @@
       <p>&copy; 2026 Pranav Rahangdale. Built with semantic HTML5 and accessible design practices.</p>
     </div>
   </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark-theme");
+      toggleBtn.textContent = "Light Mode";
+      toggleBtn.setAttribute("aria-pressed", "true");
+    }
+    toggleBtn.addEventListener("click", () => {
+      const isDark = document.body.classList.toggle("dark-theme");
+      toggleBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+      toggleBtn.setAttribute("aria-pressed", String(isDark));
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+  </script>
 </body>
 </html>
